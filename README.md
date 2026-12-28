@@ -163,6 +163,7 @@ If you're building on EVM and need a custom integration, a security review, a be
 - [Safe Modules](https://github.com/safe-global/safe-modules) — Modular extensions including 4337.
 - [Kernel (ZeroDev)](https://github.com/zerodevapp/kernel) — Modular smart-account kernel.
 - [Biconomy Smart Account](https://github.com/bcnmy/scw-contracts) — ERC-4337 wallet contracts.
+- [Chainwall](https://github.com/okcontract/chainwall) — Integrated enforcement system for privileged onchain operations across treasuries, stablecoins, tokenized assets and vaults.
 - [Pimlico Permissionless](https://github.com/pimlicolabs/permissionless.js) — Modular 4337 client and bundler SDK.
 - [Stackup Bundler](https://github.com/stackup-wallet/stackup-bundler) — Production-grade open-source 4337 bundler in Go.
 - [Skandha](https://github.com/etherspot/skandha) — TypeScript bundler.
